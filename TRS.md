@@ -1,5 +1,3 @@
-TRS Q&A
-
 There are four main operations that can currently be done, namely: 
 DEPLOY
 MINT
@@ -37,9 +35,11 @@ cd token-on-aion/example/token-on-aion
 
 In order to install all necessary dependencies, run npm install. This should install all necessary dependencies. 
 
+## 
+
 Now you can try running the application and try performing the following functonalities.
 
-1) Deploy
+### Deploy
 In order to deploy under the aion_web3 folder run:
 ```
 node ./example/token-on-aion/app.js DEPLOY
@@ -53,7 +53,7 @@ gedit config.js
 
 Paste in the address as the value of the contractAddress field. Make sure the address is in the form "0x<contractAddress>"
 
-2) Mint
+### Mint
 In the folder token-on-aion, run:
 ```
 node ./example/token-on-aion/app.js MINT <0xSomeAddress> <value>
@@ -61,7 +61,7 @@ node ./example/token-on-aion/app.js MINT <0xSomeAddress> <value>
 
 Minting will require two parameters: the address you are minting tokens to, and the number of tokens you want to mint. 
 
-3) Balance
+### Balance
 In the folder token-on-aion, run:
 ```
 node ./example/token-on-aion/app.js BALANCE <0xSomeAddress>
@@ -69,7 +69,7 @@ node ./example/token-on-aion/app.js BALANCE <0xSomeAddress>
 
 This will allow you to find the balance of the specified account. 
 
-4) Transfer
+### Transfer
 In the folder token-on-aion, run:
 ```
 node ./example/token-on-aion/app.js TRANSFER <0xSomeAddress> <value>
