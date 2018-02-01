@@ -17,6 +17,7 @@ cd aion/keystore
 Open the keystore folder to see all available account addresses. You may choose any of the addresses. Copy the last string of characters after the last '--'.
 
 e.g. From 
+
 "UTC--2017-12-19T16:14:24.041Z--8f30ce8eb81c57388bc25820b0f8d0612451c9f90091224028b9c562fc9c7036", you will only copy "8f30ce8eb81c57388bc25820b0f8d0612451c9f90091224028b9c562fc9c7036"
 
 Now navigate to the aion_web3 directory.
