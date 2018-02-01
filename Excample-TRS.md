@@ -86,18 +86,5 @@ node ./example/token-on-aion/app.js TRANSFER <0xSomeAddress> <value>
 
 This will allow you to transfer a specified number of tokens from your account to another. The address that is receiving the transfer value is specified as the second parameter. The third parameter is the value of tokens to be transferred.
 
-As an example, let's try running the tests in types.js in web3: 
-1) [If you have not done so already] clone the aion_web3 repository from [here](https://github.com/aionnetwork/aion_web3)
-2) With the kernel running, in a new terminal navigate to the aion_web3 folder and run 
-```
-node test/types.js
-```
-
-Now let's try running the multisignature wallet: 
-1) With the kernel running, in a new terminal navigate to the aion_web3 folder and run 
-```
-node example/wallet/wallet.js <acc1> PLAT4life <acc2> PLAT4life <acc3> PLAT4life <acc4> PLAT4life 
-```
-
 
 
