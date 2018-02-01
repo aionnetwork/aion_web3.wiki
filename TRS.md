@@ -40,6 +40,7 @@ cd aion
 Now that the kernel is running, open up a new terminal and under aion_web3, navigate to the token-on-aion folder:
 ```
 cd token-on-aion/example/token-on-aion
+```
 
 In order to install all necessary dependencies, run npm install. This should install all necessary dependencies. 
 
