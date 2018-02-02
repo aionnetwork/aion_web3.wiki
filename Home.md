@@ -1,28 +1,5 @@
-# Aion Compatible Web3 
+## Welcome to the Aion Compatible Web3 Wiki!
+This wiki is a guide to using the web3 application programming interface on top of the Aion network.
 
-## Requirements
-
-* nodejs
-
-## Setup
-
-```bash
-git clone https://github.com/aionnetwork/aion_web3
-go to download folder then enter "npm install"
-gulp build
-```
-
-## Usage
-
-### for nodejs 
-* npm install {path-to-aion-web3-folder}
-
-## Develop
-
-Set a provider (HttpProvider)
-
-```js
-web3.setProvider(new web3.providers.HttpProvider('http://localhost:8545'));
-var coinbase = web3.eth.coinbase;
-var balance = web3.eth.getBalance(coinbase);
-```
+## Resources
+The **installation guide** is available in the [project README.md file](https://github.com/aionnetwork/aion_web3).
