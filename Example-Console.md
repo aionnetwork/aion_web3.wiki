@@ -1,8 +1,7 @@
-#### Requirements
-
-1. nodejs
-
-2. aion kernel
+#### Setup
+Before starting this tutorial make sure you have installed the API and are running the Aion kernel.
+* The API **installation guide** is available in the project [README.md](https://github.com/aionnetwork/aion_web3) file.
+* The latest release of the Aion kernel will be available in the [Aion project](https://github.com/aionnetwork/aion/releases).
 
 #### Steps
 
@@ -10,9 +9,7 @@
 
 2. open another terminal and navigate to the aion web3 download folder
  
-3. ```npm install```
- 
-4. ```node console.js```
+3. ```node console.js```
  
 #### Try Transaction
 
@@ -24,7 +21,7 @@
 
 ![check balance](https://github.com/aionnetwork/aion_web3/blob/master/temp/console_check_balance.png)
 
-3. ```personal.unlockAccount('{acc}', '{pw}')
+3. ```personal.unlockAccount('{acc}', '{pw}')```
 
 replace {acc}, {pw} with account and password you select for transfer from
 
