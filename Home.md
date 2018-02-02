@@ -7,6 +7,7 @@ Before starting the tutorials provided on this wiki, make sure that:
 * You are **running the Aion kernel**, using the latest release of the kernel available in the [Aion project](https://github.com/aionnetwork/aion/releases).
 
 ### Tutorials
-1. [**Example Console**](https://github.com/aionnetwork/aion_web3/wiki/Example-Console) describes the steps for sending a transaction from the console.
-2. [**Example Multisignature Wallet**](https://github.com/aionnetwork/aion_web3/wiki/Example-Multisignature-Wallet) describes the steps for registering a multi-signature wallet.
-3. [**Example TRS**](https://github.com/aionnetwork/aion_web3/wiki/Example-TRS) describes the steps for deploying and using a token release schedule (TRS) contract.
+1. [**Example Console**](https://github.com/aionnetwork/aion_web3/wiki/Example-Console) describes sending a transaction from the console.
+2. [**Example Multisignature Wallet**](https://github.com/aionnetwork/aion_web3/wiki/Example-Multisignature-Wallet) describes registering a multi-signature wallet.
+3. [**Example TRS**](https://github.com/aionnetwork/aion_web3/wiki/Example-TRS) describes deploying and using a token release schedule (TRS) contract.
+4. [**Test Type**](https://github.com/aionnetwork/aion_web3/wiki/Test-Types) describes running code to verify the encode / decode types compatible with the Aion virtual machine.
