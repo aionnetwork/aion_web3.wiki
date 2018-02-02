@@ -1,11 +1,11 @@
 #### Steps
 
-1. open one terminal and run aion kernel with at least 4 accounts
+1. Open one terminal and run aion kernel with at least 4 accounts
 
-2. open another terminal and navigate to the aion web3 download folder
+2. Open another terminal and navigate to the aion web3 download folder
 
 3. ```npm install```
 
-4. run following command with acc1,pw1,acc2,pw2,acc3,pw3,acc4,pw4 replaced with yours<br>
+4. Run following command with acc1,pw1,acc2,pw2,acc3,pw3,acc4,pw4 replaced with yours<br>
 
 ```node example/wallet/wallet.js {acc1} {pw1} {acc2} {pw2} {acc3} {pw3} {acc4} {pw4}```
