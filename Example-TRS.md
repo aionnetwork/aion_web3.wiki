@@ -33,9 +33,9 @@ Now that the kernel is running, open up a new terminal and under aion_web3, navi
 
 ```
 cd example/token-on-aion/
+npm install
 ```
-
-Now in order to install all necessary dependencies, run npm install. This should install all necessary dependencies. 
+Running `npm install` should install all necessary dependencies. 
 
 Navigate to the aion folder and start the kernel.
 
