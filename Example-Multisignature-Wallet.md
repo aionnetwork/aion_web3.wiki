@@ -1,6 +1,6 @@
 #### Steps
 
-1. Open Terminal and run aion kernel with at least 4 accounts.
+1. Open Terminal and run the Aion kernel with at least 4 accounts.
 
 2. Open another terminal and navigate to the aion_web3 folder.
 
