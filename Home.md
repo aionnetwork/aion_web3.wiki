@@ -2,4 +2,11 @@
 This wiki is a guide to using the web3 application programming interface on top of the Aion network.
 
 ## Resources
-The **installation guide** is available in the project [README.md](https://github.com/aionnetwork/aion_web3) file.
+Before starting the tutorials provided on this wiki, make sure that:
+* You have **installed the API** using the installation guide available in the project [README.md](https://github.com/aionnetwork/aion_web3) file.
+* You are **running the Aion kernel**, using the latest release of the kernel available in the [Aion project](https://github.com/aionnetwork/aion/releases).
+
+### Tutorials
+1. [**Example Console**](https://github.com/aionnetwork/aion_web3/wiki/Example-Console) describes the steps for sending a transaction from the console.
+2. [**Example Multisignature Wallet**](https://github.com/aionnetwork/aion_web3/wiki/Example-Multisignature-Wallet) describes the steps for registering a multi-signature wallet.
+3. [**Example TRS**](https://github.com/aionnetwork/aion_web3/wiki/Example-TRS) describes the steps for deploying and using a token release schedule (TRS) contract.
