@@ -10,7 +10,7 @@ TRANSFER
 
 We will walk through an example on how perform these operations on top of the AION kernel with token-on-aion under aion_web3/example/token-on-aion. 
 
-TODO: [Will be adding instructions on account creation soon.]()
+TODO: Will be adding instructions on account creation soon.
 
 Begin by opening Terminal, navigating to the aion folder, and running the kernel.  
 
