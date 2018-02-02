@@ -16,7 +16,7 @@
 
 ![check balance](https://github.com/aionnetwork/aion_web3/blob/master/temp/console_check_balance.png)
 
-3. ```personal.unlockAccount('{acc}', '{pw}')```
+3. ```personal.unlockAccount('{acc}', '{pw}', {secondsToUnlock})```
 
 Replace {acc}, {pw} with account and password you select for transfer from
 
