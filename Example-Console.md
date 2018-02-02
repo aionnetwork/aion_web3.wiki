@@ -18,11 +18,11 @@
 
 3. ```personal.unlockAccount('{acc}', '{pw}')```
 
-replace {acc}, {pw} with account and password you select for transfer from
+Replace {acc}, {pw} with account and password you select for transfer from
 
 4. ```eth.sendTransaction({from: '{acc}', to: '{to_acc}', value: {amount_to_transfer}})```
 
-replace {acc},{to_acc},{amount_to_transfer} with account just unlocked, account you wanna transfer to and amount
+Replace {acc},{to_acc},{amount_to_transfer} with account just unlocked, account you wanna transfer to and amount
 
 ![transfer and check](https://github.com/aionnetwork/aion_web3/blob/master/temp/transfer_and_check_balance.png)
 
