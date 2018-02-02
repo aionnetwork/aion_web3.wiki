@@ -1,5 +1,5 @@
 ## Welcome to the Aion Compatible Web3 Wiki!
-This wiki is a guide to using the web3 application programming interface on top of the Aion network.
+This wiki is a guide to using the Web3 application programming interface on top of the Aion network.
 
 ## Resources
 Before starting the tutorials provided on this wiki, make sure that:
