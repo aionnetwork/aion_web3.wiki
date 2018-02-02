@@ -6,5 +6,5 @@
  
 3. ```npm install```
  
-4. ```node test/types.js```
+4. ```node test/types.js {acc1} {pwd1}```
  
