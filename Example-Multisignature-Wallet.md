@@ -1,9 +1,3 @@
-#### Requirements
-
-1. nodejs
-
-2. aion kernel
-
 #### Steps
 
 1. open one terminal and run aion kernel with at lease 4 accounts
