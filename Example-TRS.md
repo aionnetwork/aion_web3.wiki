@@ -12,7 +12,7 @@ We will walk through an example on how perform these operations on top of the AI
 
 For the last three operations, we will need to specify the userAddress field in the config file. Navigate into the keystore folder which is found in the aion directory. The keystore folder will contain the same list of account addresses as you would find if you went through Web3. Pick an arbitrary address and copy the last portion of the address after the last '--'. 
 
-e.g. If you choose the address 
+> e.g. If you choose the address 
 
 "UTC--2017-12-19T16:14:24.041Z--8f30ce8eb81c57388bc25820b0f8d0612451c9f90091224028b9c562fc9c7036"
 
