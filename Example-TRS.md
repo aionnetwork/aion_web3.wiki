@@ -32,7 +32,7 @@ Navigate to the configuration file under aion_web3:
 cd aion_web3/example/token-on-aion
 gedit config.js
 ```
-Add the values in userAddress and password.
+Add the values in the userAddress and password fields.
 
 Now navigate to the aion_web3 folder, and we can try performing the functionalities listed at the top.
 
