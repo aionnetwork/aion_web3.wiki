@@ -1,29 +1,69 @@
-#### Steps
+Let's take a look at how to run commands through the Web3 console. This tutorial will cover the following commands:
+* Viewing accounts
+* Checking the balance of an account
+* Unlocking an account
+* Sending a transaction from one account to another
 
-1. Open one terminal and run the aion kernel with at least one account.
+1. Open Terminal and navigate to the aion folder and run the kernel. 
 
-2. Open another terminal and navigate to the aion_web3 folder.
+```
+cd aion
+./aion.sh
+```
+
+2. Open another Terminal and navigate to the aion_web3 folder.
+
+```
+cd aion_web3
+```
  
-3. ```node console.js```
- 
-#### Try Transaction
+3. Run `console.js` using node in order to enter the Web3 console.
 
-1. ```eth.accounts```
+```
+node console.js
+```
+[console](file:///home/apalissery/Pictures/Screenshot%20from%202018-02-02%2019-26-01.png)
 
-![accounts](https://github.com/aionnetwork/aion_web3/blob/master/temp/console_accounts.png)
+The following commands will be run while in the Web3 console. 
 
-2. ```eth.getBalance('{acc}')``` 
+> Note: Replace {acc}, {pw} with the necessary account address and password.
 
+### Viewing accounts
+
+First we will try to view the accounts that are stored locally. 
+
+```
+eth.accounts
+```
+This should list out all local accounts which can be used to perform the remaining commands.
+
+### View Balance
+
+In order to view the balance in an account, run:
+
+```
+eth.getBalance('{0xacc}')
+``` 
 ![check balance](https://github.com/aionnetwork/aion_web3/blob/master/temp/console_check_balance.png)
 
-3. ```personal.unlockAccount('{acc}', '{pw}', {secondsToUnlock})```
+### Unlock Account
+In order to make a transaction, the account where the transfer is **being made from** needs to be unlocked. In order to unlock a specific account, run the command:
 
-Replace {acc}, {pw} with account and password you select for transfer from
+```
+personal.unlockAccount('{acc}', '{pw}', {secondsToUnlock})
+```
 
-4. ```eth.sendTransaction({from: '{acc}', to: '{to_acc}', value: {amount_to_transfer}})```
+### Send a Transaction
 
-Replace {acc},{to_acc},{amount_to_transfer} with account just unlocked, account you wanna transfer to and amount
+Finally, let us send a transaction from one account to another with a specified value.
+
+```
+eth.sendTransaction({from: '{acc_from}', to: '{acc_to}', value: {amount_to_transfer}})
+```
+
+Replace {acc_from}, {acc_to}, {amount_to_transfer} with account just unlocked, account you want to transfer to, and amount to transfer.
 
 ![transfer and check](https://github.com/aionnetwork/aion_web3/blob/master/temp/transfer_and_check_balance.png)
 
+As shown, the value has been transferred from the acc_from to acc_to. 
 
