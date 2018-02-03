@@ -1,9 +1,9 @@
 There are four main operations that can currently be done, namely: 
 
-*** DEPLOY**
-*** MINT**
-*** BALANCE**
-*** TRANSFER**
+* DEPLOY
+* MINT
+* BALANCE
+* TRANSFER
 
 We will walk through an example on how perform these operations on top of the AION kernel with token-on-aion under aion_web3/example/token-on-aion. 
 
