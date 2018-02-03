@@ -1,12 +1,9 @@
 There are four main operations that can currently be done, namely: 
 
-DEPLOY
-
-MINT
-
-BALANCE
-
-TRANSFER
+*** DEPLOY**
+*** MINT**
+*** BALANCE**
+*** TRANSFER**
 
 We will walk through an example on how perform these operations on top of the AION kernel with token-on-aion under aion_web3/example/token-on-aion. 
 
@@ -27,12 +24,7 @@ npm install
 ```
 Running `npm install` should install all necessary dependencies. 
 
-Navigate to the aion folder and start the kernel.
 
-```
-cd aion
-./aion.sh
-```
 
 Now open up a new terminal and navigate to the aion_web3 folder, and we can try performing the functionalities listed at the top.
 
