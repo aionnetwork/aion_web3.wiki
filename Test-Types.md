@@ -24,4 +24,4 @@ npm install
 ```
 node test/types.js {0xacc1} {pwd1}
 ```
-You should see each test run with `success` beside it if it ran successfully.
+You should see each test run with `success` beside it (if run successfully).
