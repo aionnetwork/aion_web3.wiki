@@ -26,7 +26,7 @@ node console.js
 
 The following commands will be run while in the Web3 console. 
 
-> Note: Replace {acc}, {pw} with the necessary account address and password.
+> Note: Replace {acc} and {pw} with the necessary account address and password.
 
 ### Viewing accounts
 
