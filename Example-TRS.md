@@ -7,8 +7,6 @@ There are four main operations that can currently be done, namely:
 
 We will walk through an example on how perform these operations on top of the AION kernel with token-on-aion under aion_web3/example/token-on-aion. 
 
-TODO: Will be adding instructions on account creation soon.
-
 Begin by opening Terminal, navigating to the aion folder, and running the kernel.  
 
 ```
@@ -24,9 +22,19 @@ npm install
 ```
 Running `npm install` should install all necessary dependencies. 
 
+Next we need to edit the configuration file in order to add the account address and password. 
 
+TODO: Will be adding instructions on account creation soon.
 
-Now open up a new terminal and navigate to the aion_web3 folder, and we can try performing the functionalities listed at the top.
+Navigate to the configuration file under aion_web3:
+
+```
+cd aion_web3/example/token-on-aion
+gedit config.js
+```
+Add the values in userAddress and password.
+
+Now navigate to the aion_web3 folder, and we can try performing the functionalities listed at the top.
 
 ## 
 
