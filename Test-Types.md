@@ -1,13 +1,13 @@
 The following test will go through different types including a basic dataword, addresses, fixed types, and dynamic types. 
 
-1. Open one terminal and run the aion kernel. 
+1. Open Terminal and run the Aion kernel. 
 
 ```
 cd aion
 ./aion.sh
 ```
 
-2. Open another terminal and navigate to the aion_web3 download folder.
+2. Open another terminal and navigate to the aion_web3 folder.
 
 ```
 cd aion_web3
@@ -24,4 +24,3 @@ npm install
 ```
 node test/types.js {0xacc1} {pwd1}
 ```
- 
