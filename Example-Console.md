@@ -50,7 +50,7 @@ eth.getBalance('{0xacc}')
 In order to make a transaction, the account where the transfer is **being made from** needs to be unlocked. In order to unlock a specific account, run the command:
 
 ```
-personal.unlockAccount('{acc}', '{pw}', {secondsToUnlock})
+personal.unlockAccount('{0xacc}', '{0xpw}', {secondsToUnlock})
 ```
 
 ### Send a Transaction
@@ -58,10 +58,10 @@ personal.unlockAccount('{acc}', '{pw}', {secondsToUnlock})
 Finally, let us send a transaction from one account to another with a specified value.
 
 ```
-eth.sendTransaction({from: '{acc_from}', to: '{acc_to}', value: {amount_to_transfer}})
+eth.sendTransaction({from: '{0xacc_from}', to: '{0xacc_to}', value: {amount_to_transfer}})
 ```
 
-Replace {acc_from}, {acc_to}, {amount_to_transfer} with account just unlocked, account you want to transfer to, and amount to transfer.
+Replace {0xacc_from}, {0xacc_to}, {amount_to_transfer} with account just unlocked, account you want to transfer to, and amount to transfer.
 
 ![transfer and check](https://github.com/aionnetwork/aion_web3/blob/master/temp/transfer_and_check_balance.png)
 
