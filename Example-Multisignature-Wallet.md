@@ -19,7 +19,7 @@ cd aion_web3
 npm install
 ```
 
-4. From the aion_web3 folder, run the multisignature wallet using four local account addresses (acc1,pw1,acc2,pw2,acc3,pw3,acc4,pw4 replaced with your local addresses and passwords):
+4. From the aion_web3 folder, run the multisignature wallet using four local account addresses (acc1, pw1, acc2, pw2, acc3, pw3, acc4, and pw4 should be replaced with your local addresses and passwords):
 
 ```
 node example/wallet/wallet.js {acc1} {pw1} {acc2} {pw2} {acc3} {pw3} {acc4} {pw4}
