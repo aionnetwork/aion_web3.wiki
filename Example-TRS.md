@@ -7,14 +7,7 @@ There are four main operations that can currently be done, namely:
 
 We will walk through an example on how perform these operations on top of the AION kernel with token-on-aion under aion_web3/example/token-on-aion. 
 
-Begin by opening Terminal, navigating to the aion folder, and running the kernel.  
-
-```
-cd aion
-./aion.sh
-```
-
-Now that the kernel is running, open up a new terminal and under aion_web3, navigate to the token-on-aion folder:
+open up a new terminal and under aion_web3, navigate to the token-on-aion folder:
 
 ```
 cd example/token-on-aion/
@@ -30,13 +23,40 @@ Navigate to the configuration file under aion_web3:
 cd aion_web3/example/token-on-aion
 gedit config.js
 ```
-Add the values in the userAddress and password fields.
+Add the values in the userAddress and password fields based on the new account that was generated.
 
-Now navigate to the aion_web3 folder, and we can try performing the functionalities listed at the top.
+Open the Terminal, navigating to the aion folder, delete the database folder for a fresh run, and run the kernel.  
+
+```
+cd aion
+rm -rf database
+./aion.sh
+```
+Next we need to add the account that was created to the genesis file in order to that make sure there is money in the account that will be deployed. 
+
+```
+cd aion/config
+gedit genesis.json
+```
+Replace one of the accounts already listed there with the new account that you have just created. Now you are ready to start deploying! 
+
+Before deploying any tokens, start the kernel in a Terminal:
+
+```
+cd aion
+./aion.sh
+```
+
+In another terminal, navigate to the aion_web3 folder, and we can try performing the functionalities listed at the top.
+
+```
+cd aion_web3
+```
 
 ## 
 
 ### Deploy
+
 In order to deploy the in the folder aion_web3, run:
 ```
 node ./example/token-on-aion/app.js DEPLOY 
