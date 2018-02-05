@@ -25,13 +25,13 @@ gedit config.js
 ```
 Add the values in the userAddress and password fields based on the new account that was generated.
 
-Open the Terminal, navigating to the aion folder, delete the database folder for a fresh run, and run the kernel.  
+Open the Terminal, navigating to the aion folder, delete the database folder for a fresh run:  
 
 ```
 cd aion
 rm -rf database
-./aion.sh
 ```
+
 Next we need to add the account that was created to the genesis file in order to that make sure there is money in the account that will be deployed. 
 
 ```
