@@ -22,7 +22,7 @@ npm install
 ```
 Running `npm install` should install all necessary dependencies. 
 
-Next we need to edit the configuration file in order to add the account address and password. [Here](https://github.com/aionnetwork/aion/wiki/Command-Line-Interface) is currently how to create an account. A more detailed resource will be provided later on.
+Next we need to edit the configuration file in order to add the account address and password. [Here](https://github.com/aionnetwork/aion/wiki/Command-Line-Interface) is currently where you can reference how to create a new account. A more detailed resource will be provided later on.
 
 Navigate to the configuration file under aion_web3:
 
