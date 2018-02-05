@@ -7,7 +7,7 @@ There are four main operations that can currently be done, namely:
 
 We will walk through an example on how perform these operations on top of the AION kernel with token-on-aion under aion_web3/example/token-on-aion. 
 
-open up a new terminal and under aion_web3, navigate to the token-on-aion folder:
+Open up a new terminal and under aion_web3, navigate to the token-on-aion folder:
 
 ```
 cd example/token-on-aion/
