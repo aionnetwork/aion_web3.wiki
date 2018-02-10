@@ -16,19 +16,19 @@ cd aion
 ./aion.sh
 ```
 
-5. While the kernel is running, open another Terminal and navigate to the aion_web3 folder.
+3. While the kernel is running, open another Terminal and navigate to the aion_web3 folder.
 
 ```
 cd aion_web3
 ```
 
-6. Install any necessary dependencies that are required:
+4. Install any necessary dependencies that are required:
 
 ```
 npm install
 ```
 
-7. From the aion_web3 folder, run the multisignature wallet using four local account addresses (acc1, pw1, acc2, pw2, acc3, pw3, acc4, and pw4 should be replaced with your local addresses and passwords):
+5. From the aion_web3 folder, run the multisignature wallet using four local account addresses (acc1, pw1, acc2, pw2, acc3, pw3, acc4, and pw4 should be replaced with your local addresses and passwords):
 
 ```
 node example/wallet/wallet.js {acc1} {pw1} {acc2} {pw2} {acc3} {pw3} {acc4} {pw4}
