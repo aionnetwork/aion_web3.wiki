@@ -52,6 +52,7 @@ In order to make a transaction, the account where the transfer is **being made f
 ```
 personal.unlockAccount('{0xacc}', '{0xpw}', {secondsToUnlock})
 ```
+If successful, it will output `true`, otherwise `false`.
 
 ### Send a Transaction
 
