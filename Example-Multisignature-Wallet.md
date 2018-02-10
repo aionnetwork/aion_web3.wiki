@@ -9,16 +9,7 @@ cd aion
 
 Repeat this three more times so you have created a total of four accounts. Make sure you keep track of the passwords you create associated to the respective accounts. 
 
-2. Next you need to edit the genesis file with the accounts you have created so that they are stored locally. 
-
-```
-cd aion/config
-gedit genesis.json
-```
-
-3. Replace the pre-existing account addresses with the four new ones you just created.
-
-4. Open Terminal and run the Aion kernel.
+2. Open Terminal and run the Aion kernel.
 
 ```
 cd aion
