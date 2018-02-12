@@ -28,7 +28,10 @@ Next we need to add the account that was created to the genesis file in order to
 cd aion/config
 gedit genesis.json
 ```
-Replace one of the accounts already listed there with the new account that you have just created. Now you are ready to start deploying! 
+Replace one of the accounts already listed there with the new account that you have just created. 
+
+The last step before deployment is to add values in the userAddress and password fields in the config.js file. This will determine where the tokens can be deployed. Choose one of the local accounts you have made, navigate to the config.js file found under `/aion_web3/example/token-on-aion/`. Fill in the userAddress field and the password field as strings (i.e. with 
+"") and save the updated config file. Now you are ready to start deploying! 
 
 Before deploying any tokens, start the kernel in a Terminal:
 
