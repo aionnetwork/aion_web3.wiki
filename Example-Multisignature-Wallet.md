@@ -41,4 +41,4 @@ npm install
 ```
 node example/wallet/wallet.js {acc1} {pw1} {acc2} {pw2} {acc3} {pw3} {acc4} {pw4}
 ```
-> Note: do not copy the account address and password arguments as strings, as JavaScript will by default take it in as a string. 
+> Note: Do not copy the account address and password arguments as strings, as JavaScript will by default take it in as a string. 
