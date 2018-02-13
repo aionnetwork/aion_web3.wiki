@@ -13,7 +13,7 @@ Repeat this three more times so you have created a total of four accounts. Make 
 
 ```
 cd aion/config
-gedit config.xml
+gedit genesis.json
 ```
 Copy and replace four of the existing account addresses in the genesis file.
 
