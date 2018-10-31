@@ -16,5 +16,3 @@ What are the commands you're trying to send the API? This can be the JavaScript 
 #### Output
 
 What does the API say in response? If the API errors out, please provide as much of the error message as possible.
-
-TODO: Is there a log?
