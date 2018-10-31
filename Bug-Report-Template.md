@@ -9,9 +9,9 @@ What version of the Aion API are you running? You can find this by executing
 `npm view aion-web3-v1.0 version`
 
 
-#### Command
+#### Commands
 
-What is the command you're trying to send the API? If possible, please include the parameters of the request as well.
+What are the commands you're trying to send the API? This can be the JavaScript code you're running, or just the single command that seems like it's bugging. If possible, please include the parameters of the request as well.
 
 #### Output
 
