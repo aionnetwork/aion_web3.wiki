@@ -2,23 +2,16 @@
 
 This page describes the best way to report a bug in the Aion Web3 API. Please include the following information when reporting a bug:
 
-#### Version
-
-Web3 version: 
+**Web3 version**: 
 
 You can find this by executing:
 
 `npm view aion-web3-v1.0 version`
 
-
-#### Commands
-
-Command(s) triggering the issue:
+**Command(s) triggering the issue**:
 
 What are the commands you're trying to send the API? This can be the JavaScript code you're running, or just the single command that seems like it's bugging. If possible, please include the parameters of the request as well.
 
-#### Output
-
-API output: 
+**API output**: 
 
 What does the API say in response? If the API errors out, please provide as much of the error message as possible.
