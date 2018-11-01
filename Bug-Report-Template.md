@@ -1,6 +1,6 @@
-## Bug Report Template (First draft)
+## Bug Report Template
 
-This page describes the best way to report a bug in the Aion Web3 API. Please include the following information when reporting a bug:
+Please include the following information when reporting an issue you are facing while using the Aion Web3 API.
 
 **Web3 version**: 
 
