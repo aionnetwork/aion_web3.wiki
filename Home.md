@@ -11,7 +11,9 @@ Want to get your hands dirty and build something straight away? Check out the ne
 Make sure the following software is installed locally on your machine before attempting to run Web3.
 
 ![Git Logo](img/git-logo.png)
+
 ![Node Logo](img/node-logo.png)
+
 ![NPM Logo](img/npm-logo.png)
 
 ## Node Access
