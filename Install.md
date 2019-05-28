@@ -1,5 +1,3 @@
-## Install
-
 There are two ways to install the Web3.js library into your project:
 
 - [Including the minified JavaScript file](#minifed-javascript-file).
