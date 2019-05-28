@@ -1,3 +1,5 @@
+# web3-utils
+
 This package provides utility functions for Aion dapps and other web3.js packages.
 
 ## randomHex
@@ -917,85 +919,80 @@ web3.utils.toTwosComplement('-0x1');
 > "0xffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff"
 ```
 
-## getCompilers
+## toNAmp
 
 ```javascript
-web3.eth.getCompilers([callback])
+web3.utils.toNAmp(number [, unit])
 ```
 
+Converts any `Aion` value value into `Amp`. `Amp` are the smallest Aion unit, and you should always make calculations in `Amp` and convert only for display reasons.
+
 <h3>Parameters</h3>
-- `Function` - (optional) If you pass a callback the HTTP requestion is made asynchronous.
+
+1. `number` - **String**|**Number**: The value.
+2. `unit` - **String** (optional, defaults to `aion`): The aion to convert from. Possible units are:
+    - `namp`: `1`,
+    - `uamp`: `1000`,
+    - `mamp`: `1000000`,
+    - `amp`: `1000000000`,
+    - `uaion`: `1000000000000`,
+    - `maion`: `1000000000000000`,
+    - `caion`: `10000000000000000`,
+    - `daion`: `100000000000000000`,
+    - `aion`: `100000000000000000`'
 
 <h3>Returns</h3>
 
- - `Array` - An array of strings of available compilers.
+`String`: If a number, or string is given it returns a number string.
 
 <h3>Example</h3>
 
 ```javascript
-let number = web3.eth.getCompilers();
-console.log(number):
+web3.utils.toNAmp('3.141592654')
+>'3141592654000000000'
 
-> ["lll", "solidity", "serpent"]
+web3.utils.toNAmp('0.000000000000000001')
+>'1'
+
+web3.utils.toNAmp('1', 'namp')
+> '1'
 ```
 
-## compileSolidity
+## fromNAmp
 
 ```javascript
-web3.eth.compileSolidity(sourceString [, callback])
+web3.utils.fromNAmp(number [, unit])
 ```
 
-Compiles solidity source code.
+Converts any `Amp` value into a `Aion` value. `Amp` are the smallest `Aion` unit, and you should always make calculations in `Amp` and convert only for display reasons.
 
 <h3>Parameters</h3>
 
-- `String` - The solidity source code.
-- `Function` - (optional) If you pass a callback the HTTP request is made asynchronous. See this note for details.
+1. `number` - **String**|**Number**: The value.
+2. `unit` - **String** (optional, defaults to `aion`): The aion to convert from. Possible units are:
+    - `namp`: `1`,
+    - `uamp`: `1000`,
+    - `mamp`: `1000000`,
+    - `amp`: `1000000000`,
+    - `uaion`: `1000000000000`,
+    - `maion`: `1000000000000000`,
+    - `caion`: `10000000000000000`,
+    - `daion`: `100000000000000000`,
+    - `aion`: `100000000000000000`'
 
 <h3>Returns</h3>
 
-- `Object` - Contract and compiler info.
+`String`: If a number, or string is given it returns a number string.
 
 <h3>Example</h3>
 
 ```javascript
-const source = "" + 
-   "contract test {\n" +
-   "   function multiply(uint a) returns(uint d) {\n" +
-   "       return a * 7;\n" +
-   "   }\n" +
-   "}\n";
+web3.utils.fromNAmp('3141592654000000000')
+>'3.141592654'
 
-let compiled = web3.eth.compile.solidity(source);
-console.log(compiled);
+web3.utils.fromNAmp('1')
+>'0.000000000000000001'
 
->    "test": {
-        "code": "0x605280600c6000396000f3006000357c010000000000000000000000000000000000000000000000000000000090048063c6888fa114602e57005b60376004356041565b8060005260206000f35b6000600782029050604d565b91905056",
-        "info": {
-            "source": "contract test {\n\tfunction multiply(uint a) returns(uint d) {\n\t\treturn a * 7;\n\t}\n}\n",
-            "language": "Solidity",
-            "languageVersion": "0",
-            "compilerVersion": "0.8.2",
-            "abiDefinition": [{
-                "constant": false,
-                "inputs": [{
-                    "name": "a",
-                    "type": "uint256"
-                }],
-                "name": "multiply",
-                "outputs": [{
-                    "name": "d",
-                    "type": "uint256"
-                }],
-                "type": "function"
-            }],
-            "userDoc": {
-                "methods": {}
-            },
-            "developerDoc": {
-                "methods": {}
-            }
-        }
-    }
-}
+web3.utils.fromNAmp('1', 'namp')
+> '1'
 ```
