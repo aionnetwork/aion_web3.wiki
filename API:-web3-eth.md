@@ -1,16 +1,18 @@
+# web3.eth
+
 The `web3-eth` package allows you to interact with an Aion blockchain and Aion smart contracts.
 
 ```javascript
-const Aion = require('web3-eth');
+var Eth = require('web3-eth');
 
 // "Eth.providers.givenProvider" will be set if in an Aion supported browser.
-let aion = new Aion(Aion.givenProvider || 'ws://some.local-or-remote.node:8546');
+var eth = new Eth(Eth.givenProvider || 'ws://some.local-or-remote.node:8546');
 
 
 // or using the web3 umbrella package
 
-let Web3 = require('web3');
-let web3 = new Web3(Web3.givenProvider || 'ws://some.local-or-remote.node:8546');
+var Web3 = require('web3');
+var web3 = new Web3(Web3.givenProvider || 'ws://some.local-or-remote.node:8546');
 
 // -> web3.eth
 ```
@@ -172,7 +174,6 @@ web3.eth.isMining()
 ```
 
 ## getHashrate
-
 ```javascript
 web3.eth.getHashrate([callback])
 ```
@@ -190,7 +191,6 @@ web3.eth.getHashrate()
 ```
 
 ## getGasPrice
-
 ```javascript
 web3.eth.getGasPrice([callback])
 ```
@@ -207,7 +207,6 @@ web3.eth.getGasPrice()
 ```
 
 ## getAccounts
-
 ```javascript
 web3.eth.getAccounts([callback])
 ```
@@ -225,7 +224,6 @@ web3.eth.getAccounts()
 ```
 
 ## getBlockNumber
-
 ```javascript
 web3.eth.getBlockNumber([callback])
 ```
@@ -243,7 +241,6 @@ web3.eth.getBlockNumber()
 ```
 
 ## getBalance
-
 ```javascript
 web3.eth.getBalance(address [, defaultBlock] [, callback])
 ```
@@ -265,7 +262,6 @@ web3.eth.getBalance("0x407d73d8a49eeb85d32cf465507dd71d507100c1")
 ```
 
 ## getStorageAt
-
 ```javascript
 web3.eth.getStorageAt(address, position [, defaultBlock] [, callback])
 ```
@@ -289,7 +285,6 @@ web3.eth.getStorageAt("0x407d73d8a49eeb85d32cf465507dd71d507100c1", 0)
 ```
 
 ## getCode
-
 ```javascript
 web3.eth.getCode(address [, defaultBlock] [, callback])
 ```
@@ -453,14 +448,13 @@ web3.eth.getTransaction('0x9fc76417374aa880d4449a1f7f31ec597f00b1f6f3dd2d66f4c9c
 ```
 
 ## getTransactionFromBlock
-
 ```javscript
 getTransactionFromBlock(hashStringOrNumber, indexNumber [, callback])
 ```
 
 Returns a transaction based on a block hash or number and the transactions index position.
 
-### Parameters
+## Parameters
 1. `String` - A block number or hash. Or the string `"genesis"`, `"latest"` or `"pending"` as in the `default block parameter`.
 2. `Number` - The transactions index position.
 3. `Function` - (optional) Optional callback, returns an error object as first parameter and the result as second.
@@ -476,7 +470,6 @@ var transaction = web3.eth.getTransactionFromBlock('0x4534534534', 2)
 ```
 
 ## getTransactionReceipt
-
 ```javascript
 web3.eth.getTransactionReceipt(hash [, callback])
 ```
@@ -527,7 +520,6 @@ var receipt = web3.eth.getTransactionReceipt('0x9fc76417374aa880d4449a1f7f31ec59
 ```
 
 ## getTransactionCount
-
 ```javascript
 web3.eth.getTransactionCount(address [, defaultBlock] [, callback])
 ```
@@ -550,7 +542,6 @@ web3.eth.getTransactionCount("0x11f4d0A3c12e86B4b5F39B213F7E19D048276DAe")
 ```
 
 ## sendTransaction
-
 ```javascript
 web3.eth.sendTransaction(transactionObject [, callback])
 ```
@@ -623,8 +614,8 @@ web3.eth.sendTransaction({
 ```
 
 ## sendSignedTransaction
-
-```javascipt web3.eth.sendSignedTransaction(signedTransactionData [, callback])
+```javascipt 
+web3.eth.sendSignedTransaction(signedTransactionData [, callback])
 ```
 
 Sends an already signed transaction, generated for example using `web3.eth.accounts.signTransaction`.
@@ -665,7 +656,6 @@ web3.eth.sendSignedTransaction('0x' + serializedTx.toString('hex'))
 ```
 
 ## sign
-
 ```javascript
 web3.eth.sign(dataToSign, address [, callback])
 ```
@@ -697,7 +687,6 @@ web3.eth.sign(web3.utils.utf8ToHex("Hello world"), "0x11f4d0A3c12e86B4b5F39B213F
 ```
 
 ## signTransaction
-
 ```javascript
 web3.eth.signTransaction(transactionObject, address [, callback])
 ```
@@ -740,7 +729,6 @@ web3.eth.signTransaction({
 ```
 
 ## call
-
 ```javascript
 web3.eth.call(callObject [, defaultBlock] [, callback])
 ```
@@ -794,7 +782,6 @@ web3.eth.estimateGas({
 ```
 
 ## getPastLogs
-
 ```javascript
 web3.eth.getPastLogs(options [, callback])
 ```
@@ -841,19 +828,3 @@ web3.eth.getPastLogs({
     address: '0xde0B295669a9FD93d5F28D9Ec85E40f4cb697BAe'
 },{...}]
 ```
-
-## web3.eth.compileSolidity
-
-### Parameters
-
-### Returns
-
-### Examples
-
-## web3.eth.getCompilers
-
-### Parameters
-
-### Returns
-
-### Examples
