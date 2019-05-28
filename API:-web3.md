@@ -1,3 +1,7 @@
+# Web3
+
+Class
+
 This is the main class of anything related Aion.
 
 ```javascript
