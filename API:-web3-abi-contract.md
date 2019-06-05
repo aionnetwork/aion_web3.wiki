@@ -1,4 +1,4 @@
-# web3-avm-contract
+# web3-abi-contract
 
 The `web3.eth.contract` package is an abstraction of the `web3.eth.abi` package for easier use of AVM Contracts on the Aion Blockchain.
 
@@ -34,7 +34,7 @@ web3.avm.contract.method("setString").inputs(["String"], ["Hello AVM"]).encode()
 
 <h3>Notes</h3>
 
-1. When deploying a Java contract, the `type` must be `0x2`. For any other type of transaction the `type` must be `0x1`.
+1. For AVM Contract Deployment, Method Encoding, and AVM Decoding, the transaction object used in any transaction or call must be of type `0xf`.
 2. The `to` field of a transaction object should always hold the contract address of the AVM Contract whose method you wish to use. This is the same with FastVM contracts.
 3. It is important to note that because there are different types of use cases, the data generated from `web3.avm.contract.method` may be either used to send a transaction (`web3.eth.sendTransaction`) or read the state of the blockchain (`web3.eth.call`). Methods which are mutator methods ("set-functions") that alter the state of a variable are typically those which will require a transaction to be sent. This also accounts for those which might print some message to the blockchain itself.
 
@@ -48,7 +48,7 @@ const txObject = {
     data: data,
     gasPrice: gasPrice,
     gas: gas,
-    type: '0x1'
+    type: '0xf'
 }
 let unlock = await web3.eth.personal.unlockAccount(fromAddress, fromAddressPassword, 600);
 let res = await web3.eth.sendTransaction(txObject);
@@ -65,7 +65,7 @@ const txObject = {
     data: data,
     gasPrice: gasPrice,
     gas: gas,
-    type: '0x1'
+    type: '0xf'
 }
 let ethRes = await web3.eth.call(txObject);
 let avmRes = await web3.avm.contract.decode('string', ethRes);
@@ -80,4 +80,4 @@ web3.avm.contract.decode('string', data);
 
 <h3>Method and Parameters</h3>
 
-1\. The `decode` method of the package simply calls the `web3.avm.abi.decode` method.
+1\. The `decode` method of the package simply calls the `web3.avm.abi.decode` method
