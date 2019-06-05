@@ -1,5 +1,3 @@
-# web3-avm-abi
-
 The `web3.avm.abi` functions let you decode and encode parameters to ABI (Application Binary Interface) for function calls to the Aion Virtual Machine (AVM).
 
 ## encode
