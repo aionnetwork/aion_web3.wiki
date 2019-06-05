@@ -1,4 +1,4 @@
-# web3-abi-contract
+# web3-avm-contract
 
 The `web3.eth.contract` package is an abstraction of the `web3.eth.abi` package for easier use of AVM Contracts on the Aion Blockchain.
 
