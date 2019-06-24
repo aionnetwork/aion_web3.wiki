@@ -5,7 +5,7 @@ Class
 This is the main class of anything related Aion.
 
 ```javascript
-var Web3 = require('web3');
+var Web3 = require('aion-web3');
 
 > Web3.utils
 > Web3.version
