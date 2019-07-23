@@ -7,10 +7,10 @@ When you create a new contract object you give it the json interface of the resp
 To use it standalone:
 
 ```javascript
-var Contract = require(\'web3-eth-contract\');
+var Contract = require('web3-eth-contract');
 // set provider for all later instances to use
 
-Contract.setProvider(\'<ws://localhost:8546>\');
+Contract.setProvider('<ws://localhost:8546>');
 var contract = new Contract(jsonInterface, address);
 ```
 
