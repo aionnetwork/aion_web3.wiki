@@ -20,7 +20,7 @@ This is the easiest option, since it doesn't require you to have NPM install.
 
 4. In your `html`, add include the `web3.min.js` file _before_ you call any other JavaScript files. This is the make sure that your JavaScript has access to the `Web3` object created by the `web3.min.js` file.
 
-    ```
+    ```html
     <!DOCTYPE html>
     <html>
         <head>
@@ -39,7 +39,7 @@ This is the easiest option, since it doesn't require you to have NPM install.
 
 5. You should now be able to use the `Web3` object within your JavaScript.
 
-    ```
+    ```javascript
     // Create web3 object by connecting to a node.
     let web3 = new Web3(new Web3.providers.HttpProvider("https://aion.api.nodesmith.io/v1/mastery/jsonrpc?apiKey=ab40c8f567874400a69c1e80a1399350"));
 
@@ -59,13 +59,13 @@ Follow this process if you want to add Web3.js into a node project, or you want 
 
 1. Clone the `aion_web3` Github repository:
 
-    ```
+    ```bash
     git clone https://github.com/aionnetwork/aion_web3
     ```
 
 2. Move into the directory and install the dependencies:
 
-    ```
+    ```bash
     cd aion_web3
     npm install
     ```
@@ -74,19 +74,19 @@ Follow this process if you want to add Web3.js into a node project, or you want 
 
 3. The Web3.js package is now installed in this location. You can run the console by calling it:
 
-    ```
+    ```bash
     node console.js
     ```
 
     If you want to open the console and automatically connect to a node, supply the node URL as an argument when calling `console.js`:
 
-    ```
+    ```bash
     node console.js http://192.168.33.10:8545
     ```
 
 4. You can now interact with the node using Web3.js:
 
-    ```
+    ```bash
     web3.eth.accounts.hashMessage("Hello World");
     > '0xc3406fc7d084a437f4327bf854c3806bda85f15053ebb8aac23c18cd28b68bdb'
     ```
